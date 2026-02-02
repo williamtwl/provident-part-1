@@ -1,0 +1,125 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.app-header {
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.5rem;
+}
+
+.mock-auth {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.client-selector {
+  margin-bottom: 1.5rem;
+}
+
+.client-selector label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.client-selector select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.notes-section h2 {
+  font-size: 1.125rem;
+  margin: 0 0 0.75rem 0;
+}
+
+.note-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.note-list.loading,
+.note-list.empty,
+.note-list.error {
+  padding: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+}
+
+.note-list.error {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.note-item {
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.note-content {
+  margin: 0 0 0.5rem 0;
+  white-space: pre-wrap;
+}
+
+.note-meta {
+  color: #666;
+  font-size: 0.8125rem;
+}
+
+.add-note-form label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.add-note-form textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  resize: vertical;
+}
+
+.add-note-form .form-error {
+  margin: 0 0 0.5rem 0;
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.add-note-form button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-note-form button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.add-note-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
